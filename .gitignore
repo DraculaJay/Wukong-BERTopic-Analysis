@@ -1,0 +1,14 @@
+# Python environment and Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+*.pkl
+*.model
+*.jsonl
+!data/raw/raw_sample_en.jsonl
+!data/raw/raw_sample_zh.jsonl
+
+# System files
+.DS_Store
+Thumbs.db
